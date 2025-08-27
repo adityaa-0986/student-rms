@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Student RMS</title>
+    <link href="/src/styles/tailwind.css" rel="stylesheet" />
+    <style>
+      /* Subtle animated gradient background */
+      body {
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        color: #f1f5f9;
+        background: linear-gradient(270deg, #0f172a, #1e293b, #0f172a);
+        background-size: 600% 600%;
+        animation: gradientAnimation 20s ease infinite;
+      }
+
+      @keyframes gradientAnimation {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+      }
+
+      p {
+        opacity: 0.7;
+      }
+    </style>
+    <script>
+      // Keep existing redirect
+      window.location.href = "/src/pages/login.html";
+    </script>
+  </head>
+  <body>
+    <p class="text-sm/relaxed">Redirecting to login…</p>
+  </body>
+</html>
